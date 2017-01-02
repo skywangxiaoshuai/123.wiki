@@ -1,4 +1,4 @@
-``
+````
 # -----------------------------
 # PostgreSQL configuration file
 # -----------------------------
@@ -622,3 +622,4 @@ default_text_search_config = 'pg_catalog.simple'
 #------------------------------------------------------------------------------
 
 # Add settings for extensions here
+``
